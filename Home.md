@@ -1,4 +1,4 @@
 Welcome to the MICROSERVICE-RESTful-Nodejs wiki!
 
 
-![Alt](Untitled Diagram.png)
+![Alt](/Untitled Diagram.png)

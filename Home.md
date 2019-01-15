@@ -1,4 +1,4 @@
 Welcome to the MICROSERVICE-RESTful-Nodejs wiki!
 
 
-![Alt](/Untitled Diagram.png)
+![Alt](https://github.com/tudtude/MICROSERVICE-RESTful-Nodejs/blob/master/Untitled%20Diagram.png)
